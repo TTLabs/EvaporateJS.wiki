@@ -1,5 +1,3 @@
-# Evaporate.create()
-
 As of version 2.0, Evaporate supports the Promise interface. Instead of instantiating the Evaporate class as you would in earlier verions, use
 the `create` class method of Evaporate like so:
 
