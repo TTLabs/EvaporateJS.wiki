@@ -4,6 +4,7 @@
 - [#pause()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.pause())
 - [#resume()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.resume())
 - [#cancel()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.cancel())
+- [#supported](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.supported)
 
 ###[Compatibility](https://github.com/TTLabs/EvaporateJS/wiki/Browser-Compatibility)
 
