@@ -1,5 +1,3 @@
-# Evaporate.prototype.add()
-
 `var completionPromise = evaporate.add(config[, overrideOptions])`
 
 `config` is an object with 2 required keys:
