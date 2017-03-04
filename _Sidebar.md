@@ -1,13 +1,17 @@
-- [API documentation](https://github.com/TTLabs/EvaporateJS/wiki/API)
-  - [#create()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.create())
-  - [#add()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.add())
-  - [#pause()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.pause())
-  - [#resume()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.resume())
-  - [#cancel()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.cancel())
-- [Compatibility](https://github.com/TTLabs/EvaporateJS/wiki/Browser-Compatibility)
-- [Important Usage Notes](https://github.com/TTLabs/EvaporateJS/wiki/Important-Usage-Notes)
-- [Examples](https://github.com/TTLabs/EvaporateJS/wiki/Examples)
-  - [Configuring S3 Bucket](https://github.com/TTLabs/EvaporateJS/wiki/Configuring-The-AWS-S3-Bucket)
-  - [ReadableStreams support](https://github.com/TTLabs/EvaporateJS/wiki/Support-for-Node.js-FileSystem-(fs)-and-ReadableStreams)
-- [Migration](https://github.com/TTLabs/EvaporateJS/wiki/Migrating-from-v1-to-v2)
-- [Integrations](https://github.com/TTLabs/EvaporateJS/wiki/Integrations)
+**[API documentation](https://github.com/TTLabs/EvaporateJS/wiki/API)**
+- [#create()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.create())
+- [#add()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.add())
+- [#pause()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.pause())
+- [#resume()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.resume())
+- [#cancel()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.cancel())
+
+**[Compatibility](https://github.com/TTLabs/EvaporateJS/wiki/Browser-Compatibility)**
+
+**[Important Usage Notes](https://github.com/TTLabs/EvaporateJS/wiki/Important-Usage-Notes)**
+**[Examples](https://github.com/TTLabs/EvaporateJS/wiki/Examples)**
+- [Configuring S3 Bucket](https://github.com/TTLabs/EvaporateJS/wiki/Configuring-The-AWS-S3-Bucket)
+- [ReadableStreams support](https://github.com/TTLabs/EvaporateJS/wiki/Support-for-Node.js-FileSystem-(fs)-and-ReadableStreams)
+
+**[Migration](https://github.com/TTLabs/EvaporateJS/wiki/Migrating-from-v1-to-v2)**
+
+**[Integrations](https://github.com/TTLabs/EvaporateJS/wiki/Integrations)**
