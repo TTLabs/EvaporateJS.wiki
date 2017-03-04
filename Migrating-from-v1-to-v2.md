@@ -1,8 +1,6 @@
-# Migrating from v1 to v2
-
 Even though the changes between v1.x and v2.0 are significant, V2.0 attempts to keep the migration process simple.
 
-## Breaking Changes to the API
+# Breaking Changes to the API
 
 1. Instantiate Evaporate with the new [`create`](#api) class method and not with the `new` keyword. The default
    AWS Signature Version is now 4. If you are using AWS V2 Signatures, then you must explicitly specify the signature
@@ -23,7 +21,7 @@ Even though the changes between v1.x and v2.0 are significant, V2.0 attempts to 
    (Internet Explorer), you will need to include a compliant Promise polyfill such as
    [es6-promise](https://github.com/stefanpenner/es6-promise).
 
-## Changes to Basic Retry on Error Behavior
+# Changes to Basic Retry on Error Behavior
 1. With the addition of pluggable signing methods implementing the Promise interface, it is possible for the signing
    method promise to reject. Previously, Evaporated treated virtually any error in the upload process as a trigger to
    (indefinitely) retry the request. As of v2.0, if the pluggable signing method rejects, the file upload will also
