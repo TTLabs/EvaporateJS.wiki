@@ -1,0 +1,1 @@
+- [Evaporate.prototype.add()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.add())
