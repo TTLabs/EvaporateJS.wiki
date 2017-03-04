@@ -1,5 +1,3 @@
-Welcome to the EvaporateJS wiki!
-
 ### [API documentation](https://github.com/TTLabs/EvaporateJS/wiki/API)
 - [#create()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.create())
 - [#add()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.add())
@@ -8,7 +6,9 @@ Welcome to the EvaporateJS wiki!
 - [#cancel()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.cancel())
 - [#supported](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.supported)
 
-###[Compatibility](https://github.com/TTLabs/EvaporateJS/wiki/Browser-Compatibility)
+### [Compatibility](https://github.com/TTLabs/EvaporateJS/wiki/Browser-Compatibility)
+
+### [Changelog](https://github.com/TTLabs/EvaporateJS/blob/master/CHANGELOG.md)
 
 ### [Important Usage Notes](https://github.com/TTLabs/EvaporateJS/wiki/Important-Usage-Notes)
 
