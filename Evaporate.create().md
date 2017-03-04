@@ -95,10 +95,10 @@ Available configuration options:
   implemented as an `ArrayBufferView` [`Uint8Array`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array). For example:
 
     ```javascript
-    function (file, start, end) {
-        // Node returns a Stream of Uint8Array
-        return fs.createReadStream(file.path, {start: start, end: end});
-    }
+  function (file, start, end) {
+      // Node returns a Stream of Uint8Array
+      return fs.createReadStream(file.path, {start: start, end: end});
+  }
     ```
 * **aws_url**: default='https://s3.amazonaws.com', the S3 endpoint URL. If you have a bucket in a region other than US
     Standard, you will need to change this to the correct endpoint from the
@@ -156,19 +156,19 @@ Available configuration options:
 * **signParams**: _Object_. an object of key/value pairs that will be passed to _all_ calls to the `signerUrl`. The
 value can be a function. For example:
 
-```javascript
+    ```javascript
 signParams: {
     vip: true,
     username: function () { return user.name; }
 }
-```
+    ```
 
 * **signHeaders**: _Object_. an object of key/value pairs that will be passed as headers to _all_ calls to the `signerUrl`.The
 value can be a function. For example:
 
-```javascript
+    ```javascript
 signHeaders: {
     xVip: 1,
     x-user-name: function () { return user.name; }
 }
-```
+    ```
