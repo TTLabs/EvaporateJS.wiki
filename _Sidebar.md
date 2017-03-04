@@ -16,4 +16,4 @@
 
 ### [Migration](https://github.com/TTLabs/EvaporateJS/wiki/Migrating-from-v1-to-v2)
 
-### [Integrations](https://github.com/TTLabs/EvaporateJS/wiki/Integrations)**
+### [Integrations](https://github.com/TTLabs/EvaporateJS/wiki/Integrations)
