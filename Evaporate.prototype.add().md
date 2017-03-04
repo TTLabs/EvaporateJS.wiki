@@ -13,23 +13,23 @@
   be uploaded.
 
   ```javascript
-      Evaporate.create({
-        bucket: 'mybucket'
-      })
-      .then(function (evaporate) {
-        evaporate.add({
-          name: 'myFile',
-          file: new File()
-        })
-        .then(
-          function (awsS3ObjectKey) {
-            // "Sucessfully uploaded to: mybucket/myfile"
-            console.log('Successfully uploaded to:', awsS3ObjectKey);
-          },
-          function (reason) {
-            console.log('Failed to upload because:', reason);
-          }
-        );
+  Evaporate.create({
+    bucket: 'mybucket'
+  })
+  .then(function (evaporate) {
+    evaporate.add({
+      name: 'myFile',
+      file: new File()
+    })
+    .then(
+      function (awsS3ObjectKey) {
+        // "Sucessfully uploaded to: mybucket/myfile"
+        console.log('Successfully uploaded to:', awsS3ObjectKey);
+      },
+      function (reason) {
+        console.log('Failed to upload because:', reason);
+      }
+    );
   ```
 
 
