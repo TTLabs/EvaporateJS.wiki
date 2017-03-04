@@ -1,4 +1,4 @@
-## Running the example application
+# Running the example application
 
 The example application is a simple and quick way to see evaporate.js work.  There are some basic steps needed to make it run locally:
 
@@ -30,3 +30,8 @@ var promise = Evaporate.create({
 ```bash
 $ dev_appserver.py app.yaml
 ```
+
+# More examples
+- [Configuring S3 Bucket](https://github.com/TTLabs/EvaporateJS/wiki/Configuring-The-AWS-S3-Bucket)
+- [ReadableStreams support](https://github.com/TTLabs/EvaporateJS/wiki/Support-for-Node.js-FileSystem-(fs)-and-ReadableStreams)
+- [Using AWS Lambda to Sign Requests](https://github.com/TTLabs/EvaporateJS/wiki/Using-AWS-Lambda-to-Sign-Requests)
