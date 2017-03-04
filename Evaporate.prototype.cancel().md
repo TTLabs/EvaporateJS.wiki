@@ -1,5 +1,3 @@
-# Evaporate.prototype.cancel()
-
 `var cancellationPromise = evaporate.cancel([file_key])`
 
 `file_key` is the optional file key of the upload that you want to cancel. If `file_key` is not defined, then all
