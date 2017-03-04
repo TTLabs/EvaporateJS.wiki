@@ -1,5 +1,3 @@
-# Evaporate.prototype.pause()
-
 `var pausedPromise = evaporate.pause([file_key[, options]])`
 
 Pauses the upload for the file identified by the object file key or all files. If options include `force`,
