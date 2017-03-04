@@ -1,6 +1,3 @@
-# Evaporate.prototype.resume()
-
-
 `var resumptionPromise = evaporate.resume([file_key])`
 
 Resumes the upload for the file identified by the file key, or all files if the file key is not
