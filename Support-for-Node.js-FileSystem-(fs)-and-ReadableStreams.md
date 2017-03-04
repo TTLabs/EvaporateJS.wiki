@@ -14,7 +14,7 @@ Chromium's built-in support behind the File Input and assumes that the file is i
 
 ## Installation
 The electron sample is in `examples/electron`. You will need to update
-`examples/electron/index.html`(https://github.com/TTLabs/EvaporateJS/blob/electron/example/electron/index.html) with your AWS keys
+[examples/electron/index.html](https://github.com/TTLabs/EvaporateJS/blob/electron/example/electron/index.html) with your AWS keys
 and other signature/signing options. You will probably want to adjust `readableStreamPartMethod` to your needs as well.
 
 Or better yet, implement a native file picker and submit the improvements to Evaporate.
