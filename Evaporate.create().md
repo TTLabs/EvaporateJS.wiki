@@ -157,18 +157,18 @@ Available configuration options:
 value can be a function. For example:
 
     ```javascript
-signParams: {
+  signParams: {
     vip: true,
     username: function () { return user.name; }
-}
+  }
     ```
 
 * **signHeaders**: _Object_. an object of key/value pairs that will be passed as headers to _all_ calls to the `signerUrl`.The
 value can be a function. For example:
 
     ```javascript
-signHeaders: {
+  signHeaders: {
     xVip: 1,
     x-user-name: function () { return user.name; }
-}
+  }
     ```
