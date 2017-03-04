@@ -1,1 +1,6 @@
+- [Evaporate.create()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.create())
 - [Evaporate.prototype.add()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.add())
+- [Evaporate.prototype.cancel()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.cancel())
+- [Evaporate.prototype.pause()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.pause())
+- [Evaporate.prototype.resume()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.resume())
+- [Evaporate.prototype.supported](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.prototype.supported)
