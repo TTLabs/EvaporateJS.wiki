@@ -1,5 +1,3 @@
-# Browser Compatibility
-
 Any browser that supports the JavaScript [File API](https://developer.mozilla.org/en-US/docs/Web/API/File)
 should be compatible. The File API, includes the `FileReader` object that
 Evaporate uses to calculate MD5 checksums through the `readAsArrayBuffer`
