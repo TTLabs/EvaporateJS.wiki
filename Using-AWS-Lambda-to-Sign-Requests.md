@@ -5,7 +5,7 @@ directly.
 
     <script src="https://sdk.amazonaws.com/js/aws-sdk-2.2.43.min.js"></script>
 
-* Create a `customAuthMethod` see: [`signing_example_lambda.js`](example/signing_example_lambda.js)
+* Create a `customAuthMethod` see: [`signing_example_lambda.js`](https://github.com/TTLabs/EvaporateJS/blob/master/example/signing_example_lambda.js)
 
   The custom authorization method should use AWS Lambda to calculate the signature. The function will receive
   the signHeaders, signParams, string to sign and datetime used to calcualte the string to sign.
