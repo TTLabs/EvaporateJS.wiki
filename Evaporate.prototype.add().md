@@ -97,7 +97,11 @@ to pause.
     {
         speed: 70343222.003493043, // avgSpeedBytesPerSecond,
         readableSpeed: "703 Kb",
-        loaded: 7034333 // Bytes loaded since the last call
+        loaded: 7034333, // Bytes loaded since the last call. it's for part upload.
+        totalUploaded: 10024457, // Total bytes uploaded
+        remainingSize: 20000000,
+        secondsLeft: 10, //when -1, it's unknown.
+        fileSize: 30024457
     }
     ```
 
