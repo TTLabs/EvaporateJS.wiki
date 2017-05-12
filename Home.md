@@ -12,6 +12,8 @@
 
 ### [Important Usage Notes](https://github.com/TTLabs/EvaporateJS/wiki/Important-Usage-Notes)
 
+### [Who Uses EvaporateJS?](https://github.com/TTLabs/EvaporateJS/wiki/Who-Uses-EvaporateJS%3F)
+
 ### [Examples](https://github.com/TTLabs/EvaporateJS/wiki/Examples)
 - [Configuring S3 Bucket](https://github.com/TTLabs/EvaporateJS/wiki/Configuring-The-AWS-S3-Bucket)
 - [ReadableStreams support](https://github.com/TTLabs/EvaporateJS/wiki/Support-for-Node.js-FileSystem-(fs)-and-ReadableStreams)
