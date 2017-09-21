@@ -18,13 +18,13 @@ Evaporate.create(config)
 ```
 
 The promise `create` returns will resolve with a reference to the fully initialized evaporate instance or reject with a reason as to why
-Evaporate could not intitialize. If you use `timeUrl`, you should use the `create` method because the promise only resolves after the
+Evaporate could not initialize. If you use `timeUrl`, you should use the `create` method because the promise only resolves after the
 time offset is available.
 
 `config` minimally consists of `bucket` and `aws_key` and one of the
 following combinations of signing options:
 
-1. A custom `signerUrl` that returns the signture or signing response required
+1. A custom `signerUrl` that returns the signature or signing response required
     for the specified `awsSignatureVersion`.
 3. A custom authorization method defined with `customAuthMethod`.
 
@@ -33,11 +33,11 @@ also be provided for additional processing of responses from `signerUrl`. If the
 request to signerUrl responds with 401 Unauthorized or 403 Permission Denied, then
 the upload will stop. Any other status will attempt to retry the request.
 
-If the custom authorization Promise rejects,then the upload will stop.
+If the custom authorization Promise rejects, then the upload will stop.
 
 Available configuration options:
 
-* **bucket**: the name of your bucket to which you want the files uploaded , for example 'my.bucket.name'. Note that
+* **bucket**: the name of your bucket to which you want the files uploaded, for example 'my.bucket.name'. Note that
     the `cloudfront` option will determine where the bucket name appears in the `aws_url`.
 * **aws_key**: your AWS key, for example 'AKIAIQC7JOOdsfsdf'
 * **signerUrl**: a url on your application server which will sign the request according to your chosen AWS signature method (Version 2 or 4). For example
@@ -106,7 +106,7 @@ Available configuration options:
 
     #### How Evaporate Determines the Default AWS Url
 
-    Evaporate will create a virutal host that includes the `bucket` when `cloudfront` is set when it creates
+    Evaporate will create a virtual host that includes the `bucket` when `cloudfront` is set when it creates
     the default AWS url. Evaporate always creates a virtual host with S3 transfer acceleration enabled.
 
     1. With `s3Acceleration`: `https://<bucket>.s3-accelerate.amazonaws.com`.
@@ -143,10 +143,10 @@ Available configuration options:
     JavaScript object will be used instead of `localStorage`, even if `localStorage` is supported by the environment.
 * **s3FileCacheHoursAgo**: default=null (no cache), whether to use the S3 uploaded cache of parts and files for ease of recovering after
     client failure or page refresh. The value should be a whole number representing the number of hours ago to check for uploaded parts
-    and files. The uploaded parts and and file status are retrieved from S3. If no cache is set, Evaporate will not resume uploads after
+    and files. The uploaded parts and file status are retrieved from S3. If no cache is set, Evaporate will not resume uploads after
     client or user errors. Refer to the section below for more information on this configuration option.
 * **onlyRetryForSameFileName**: default=false, if the same file is uploaded again, should a retry only be attempted
-    if the file name matches the time that file name was previously uploaded. Otherwise the upload is resumed to the
+    if the file name matches the time that file name was previously uploaded. Otherwise, the upload is resumed to the
     previous file name that was used.
 * **allowS3ExistenceOptimization**: default=false, whether to verify file existence against S3 storage. Enabling this option requires
     that the target S3 bucket object permissions include the `s3:GetObject` action for the authorized user performing the upload. If enabled, if the uploader
