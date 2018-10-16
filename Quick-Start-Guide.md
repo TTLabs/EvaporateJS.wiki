@@ -23,7 +23,7 @@ The PUT and ETag options are essential, and DELETE is required for multipart upl
 
 All S3 uploads must be authorized using your AWS secret key. To keep your key private, Evaporate will generate an upload policy and send it to your application server for signing. A signature is just a SHA hash derived from the proposed upload policy combined with your AWS secret key. Once Evaporate has a policy signature, it can start uploading a file directly from the browser.
 
-To establish a signing service, define a GET route that recieves `datetime` and `to_sign` params, and provides an AWS v4 signature as the response text. For example:
+To establish a signing service, define a GET route that recieves `datetime` and `to_sign` params, and provides an [AWS v4 signature](https://docs.aws.amazon.com/general/latest/gr/sigv4-calculate-signature.html) as the response text. For example:
 
 ```ruby
 def signv4_upload
