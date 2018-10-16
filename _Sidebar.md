@@ -1,4 +1,4 @@
-### [Quick Start Guide]
+### [[Quick Start Guide]]
 
 ### [API documentation](https://github.com/TTLabs/EvaporateJS/wiki/API)
 - [#create()](https://github.com/TTLabs/EvaporateJS/wiki/Evaporate.create())
