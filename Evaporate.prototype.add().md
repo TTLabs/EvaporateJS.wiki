@@ -77,7 +77,7 @@ to pause.
     For information on _stats_, refer to the `progress()` callback.
 
 * **nameChanged**: _function(awsObjectKey)_. a function that will be called when the requested AWS S3 object key changes
-    because either because the requested object was previously interrupted (and is being resumed) or because the entire
+    either because the requested object was previously interrupted (and is being resumed) or because the entire
     object already exists on S3.
 
 * **info**: _function(msg)_. a function that will be called with a debug/info message, usually logged as well.
