@@ -56,7 +56,7 @@ Available configuration options:
     function (signParams, signHeaders, stringToSign, signatureDateTime, canonicalRequest) { // pluggable signing
         return new Promise(function (resolve, reject) {
             resolve('computed signature');
-        }
+        })
     }
     ```
 
