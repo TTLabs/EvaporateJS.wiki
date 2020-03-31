@@ -1,1 +1,0 @@
--- Footer was created publicly --
