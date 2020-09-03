@@ -2,7 +2,7 @@
 
 `config` is an object with 2 required keys:
 
-* **name**: _String_. the S3 ObjectName that the completed file will have
+* **name**: _String_. the S3 ObjectName that the completed file will have (you can upload to folders in a bucket by providing path to the uploaded file within a folder)
 * **file**: _File_. The reference to the JavaScript [File](https://developer.mozilla.org/en-US/docs/Web/API/File)
   object to upload.
 
