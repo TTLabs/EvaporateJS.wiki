@@ -39,7 +39,7 @@ Available configuration options:
 
 * **bucket**: the name of your bucket to which you want the files uploaded, for example 'my.bucket.name'. Note that
     the `cloudfront` option will determine where the bucket name appears in the `aws_url`.
-* **aws_key**: your AWS key, for example 'AKIAIQC7JOOdsfsdf'
+* **aws_key**: default=undefined, your AWS key, for example 'AKIAIQC7JOOdsfsdf'. Required when `awsSignatureVersion` is `'4'`.
 * **signerUrl**: a url on your application server which will sign the request according to your chosen AWS signature method (Version 2 or 4). For example
     'http://myserver.com/auth_upload'. When using AWS Signature Version 4, this URL must respond with the V4 signing key. If you don't want to use
     a signerURL and want to sign the request yourself, then you sign the request using `signResponseHandler`.
@@ -117,7 +117,6 @@ Available configuration options:
     `https://s3.dualstack.us-east-1.amazonaws.com`.
 
     Note: If you specify your own `aws_url` as an S3 virtual host, then you must also explicitly set `cloudfront`.
-* **aws_key**: default=undefined, the AWS Account key to use. Required when `awsSignatureVersion` is `'4'`.
 * **awsRegion**: default='us-east-1', Required when `awsSignatureVersion` is `'4'`. When set, the awsRegion will help
     determine the default aws_url to use. See notes above for `aws_url`.
 * **awsSignatureVersion**: default='4', Determines the AWS Signature signing process version to use. Set this option to `'2'` for Version 2 signatures.
