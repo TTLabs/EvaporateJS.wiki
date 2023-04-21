@@ -132,10 +132,10 @@ Available configuration options:
     Method signature is `function (data) { return 'computed MD5 digest of data'; }` where `data` is a JavaScript `ArrayBuffer` representation of the part
     payload to encode. If you are using:
     - Spark MD5, the method would look like this: `function (data) { return btoa(SparkMD5.ArrayBuffer.hash(data, true)); }`.
-    - Node.js: `function (data) { return crypto.createHash('md5').update(data).digest('base64'); }`.
+    - Node.js: `function (data) { return crypto.createHash('md5').update(Buffer.from(data)).digest('base64'); }`.
     - AWS SDK for JavaScript: `function (data) { return AWS.util.crypto.md5(data, 'base64'); }`.
 * **cryptoHexEncodedHash256**: default=undefined, a method that computes the lowercase base 16 encoded SHA256 hash. Required when `awsSignatureVersion` is `'4'`.
-    - Node.js: `function (data) { return crypto.createHash('sha256').update(data).digest('hex'); }`.
+    - Node.js: `function (data) { return crypto.createHash('sha256').update(Buffer.from(data)).digest('hex'); }`.
     - AWS SDK for JavaScript: `function (data) { return AWS.util.crypto.sha256(data, 'hex'); }`.
 * **mockLocalStorage**: default=false, whether to use a local object to cache Evaporate upload attempts, rather than
     `localStorage`. Set this if you want to resume uploads in non-browser environments. If set, then a plain old
